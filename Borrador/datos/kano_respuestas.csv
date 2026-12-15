@@ -1,0 +1,41 @@
+participante_id,rol,caracteristica_id,requisito_id,funcional,disfuncional,categoria_item
+P01,Bioquímico,K-01,RF-03,LE,DG,M
+P02,Paciente,K-01,RF-03,MG,NE,A
+P03,Médico,K-01,RF-03,LE,DG,M
+P04,Recepcionista,K-01,RF-03,LE,DG,M
+P05,Toma de muestras,K-01,RF-03,LE,DG,M
+P01,Bioquímico,K-02,RF-02,MG,DG,O
+P02,Paciente,K-02,RF-02,MG,TO,A
+P03,Médico,K-02,RF-02,MG,NE,A
+P04,Recepcionista,K-02,RF-02,MG,DG,O
+P05,Toma de muestras,K-02,RF-02,LE,DG,M
+P01,Bioquímico,K-03,RF-04,MG,DG,O
+P02,Paciente,K-03,RF-04,MG,TO,A
+P03,Médico,K-03,RF-04,MG,TO,A
+P04,Recepcionista,K-03,RF-04,MG,DG,O
+P05,Toma de muestras,K-03,RF-04,MG,DG,O
+P01,Bioquímico,K-04,RF-05,LE,DG,M
+P02,Paciente,K-04,RF-05,NE,NE,I
+P03,Médico,K-04,RF-05,MG,DG,O
+P04,Recepcionista,K-04,RF-05,LE,DG,M
+P05,Toma de muestras,K-04,RF-05,LE,DG,M
+P01,Bioquímico,K-05,RF-07,LE,DG,M
+P02,Paciente,K-05,RF-07,MG,DG,O
+P03,Médico,K-05,RF-07,MG,DG,O
+P04,Recepcionista,K-05,RF-07,LE,TO,I
+P05,Toma de muestras,K-05,RF-07,MG,DG,O
+P01,Bioquímico,K-06,RF-08,LE,DG,M
+P02,Paciente,K-06,RF-08,LE,DG,M
+P03,Médico,K-06,RF-08,LE,DG,M
+P04,Recepcionista,K-06,RF-08,LE,DG,M
+P05,Toma de muestras,K-06,RF-08,LE,TO,I
+P01,Bioquímico,K-07,RF-10,MG,NE,A
+P02,Paciente,K-07,RF-10,MG,TO,A
+P03,Médico,K-07,RF-10,MG,TO,A
+P04,Recepcionista,K-07,RF-10,MG,TO,A
+P05,Toma de muestras,K-07,RF-10,NE,NE,I
+P01,Bioquímico,K-08,RF-11,MG,NE,A
+P02,Paciente,K-08,RF-11,MG,TO,A
+P03,Médico,K-08,RF-11,MG,DG,O
+P04,Recepcionista,K-08,RF-11,NE,NE,I
+P05,Toma de muestras,K-08,RF-11,NE,NE,I
