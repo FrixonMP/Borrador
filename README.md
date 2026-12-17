@@ -1,8 +1,8 @@
 # TA-TAR-02-SUM: Priorización de Requisitos con MoSCoW, Kano y Votación Ponderada
 
 **Asignatura:** Ingeniería de Requerimientos (ISR-401) — Paralelo A 4to nivel  
-**Universidad:** Universidad Técnica Estatal de Quevedo 
-**Estudiante:** Morán Pilaguano Frixon Fernando  
+**Universidad:** Universidad Técnica Estatal de Quevedo  
+**Estudiante:** Morán Pilaguano Frixon Fernando   
 **Dominio asignado:** Dominio 10 — *Laboratorio clínico: órdenes, muestras y resultados*  
 **Fecha límite de commits:** Miércoles 16 de diciembre de 2026, 23:59  
 
