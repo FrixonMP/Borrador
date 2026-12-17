@@ -62,3 +62,4 @@ python datos/calcular_spearman.py
 * **Herramienta y versión:** Google Gemini (modelo Gemini 3 Flash, versión de diciembre de 2026).
 * **Finalidad de uso:** Apoyo limitado exclusivamente a la revisión ortográfica y gramatical, así como al diagnóstico de errores de compilación en LaTeX.
 * **Forma de verificación:** Cotejo directo línea por línea de `main.tex` y `main.pdf`, compilación local con `pdflatex` / `bibtex` y verificación manual de todos los datos y cálculos.
+* 
