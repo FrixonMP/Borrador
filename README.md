@@ -1,6 +1,6 @@
 # TA-TAR-02-SUM: Priorización de Requisitos con MoSCoW, Kano y Votación Ponderada
 
-**Asignatura:** Ingeniería de Requerimientos (ISR-401) — Paralelo A 4to nivel 
+**Asignatura:** Ingeniería de Requerimientos (ISR-401) — Paralelo A 4to nivel
 **Universidad:** Universidad Técnica Estatal de Quevedo 
 **Estudiante:** Morán Pilaguano Frixon Fernando  
 **Dominio asignado:** Dominio 10 — *Laboratorio clínico: órdenes, muestras y resultados*  
@@ -56,16 +56,6 @@ Para verificar las sumas de puntos (100 por votante), recalcular el índice *Bet
 ```bash
 python datos/calcular_spearman.py
 ```
-
-### Resultados esperados (`datos/resumen_spearman.csv`)
-| Métrica | Valor |
-| :--- | :---: |
-| `rho_moscow_voto_20` (MoSCoW vs. Votación, 20 requisitos) | `0.4090` |
-| `rho_moscow_kano_8` (MoSCoW vs. Kano, 8 requisitos) | `0.1753` |
-| `rho_moscow_voto_8` (MoSCoW vs. Votación, 8 requisitos) | `0.3409` |
-| `rho_kano_voto_8` (Kano vs. Votación, 8 requisitos) | `-0.2530` |
-
----
 
 ## Declaración de Uso de Inteligencia Artificial
 
