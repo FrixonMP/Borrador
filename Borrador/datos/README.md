@@ -1,30 +1,34 @@
-# DentiTech — Sistema de Gestión Integral para la Clínica Odontológica Medicus
+# Registro Personal de Correcciones — TA-PFC-E1
 
-**Asignatura:** Ingeniería de Requerimientos (ISR-401) — 4.° Nivel, Paralelo A  
-**Universidad:** Universidad Técnica Estatal de Quevedo (UTEQ) — Facultad de Ciencias de la Computación  
+**Estudiante:** Morán Pilaguano Frixon Fernando  
+**Asignatura:** Ingeniería de Requerimientos (ISR-401) — Paralelo A  
+**Equipo:** DentiTech (Clínica Odontológica Medicus)  
 **Docente:** Gleiston Cicerón Guerrero Ulloa, PhD  
-**Organización Cliente:** Clínica Odontológica Medicus (Cooperativa Jet, Quevedo, Los Ríos, Ecuador)  
-**Entregable:** Proyecto Fin de Curso — Entrega 1 (`TA-PFC-E1`) / Base para `TA-PFC-02`
+**Propósito:** Resumen auxiliar de las correcciones aplicadas tras la retroalimentación de la Entrega 1 (`TA-PFC-E1`) para facilitar su revisión en `TA-PFC-02`.
 
 ---
 
-## Registro de Correcciones y Mejoras Aplicadas
-
-Frente a la retroalimentación recibida en `TA-PFC-E1`, se realizaron las siguientes correcciones documentales y técnicas:
+## Correcciones Aplicadas
 
 1. **Reestructuración de la Sección 2 (Partes Interesadas y Contexto del Sistema):**
    * `2.1.` Identificación y Caracterización de Partes Interesadas
    * `2.2.` Matriz Poder-Interés
    * `2.3.` Contexto y Límites del Sistema
-   * `2.4.` Análisis de las Ocho Perspectivas del Contexto (alineadas a las 8 perspectivas del sílabo: *Uso, Sujeto, TI, Desarrollo, Negocio, Innovación, Sociedad y Técnica*)
+   * `2.4.` Análisis de las Ocho Perspectivas del Contexto (alineadas a las 8 perspectivas del sílabo)
    * `2.4.1.` Partes interesadas complementarias
    * `2.4.2.` Correspondencia con el plan de elicitación
-2. **Corrección de compilación LaTeX:** Se resolvieron los errores de sintaxis y referencias en `main.tex`, logrando una compilación limpia.
-3. **Estandarización del PDF principal:** El documento compilado se renombró de `DentiTech.pdf` a `main.pdf`.
-4. **Actualización de instrumentos con fuente editable (`.tex` + `.pdf`):**
+2. **Compilación LaTeX:** Se corrigieron los errores que impedían compilar el documento; actualmente compila limpio.
+3. **Estandarización del PDF:** El archivo compilado se renombró de `DentiTech.pdf` a `main.pdf`.
+4. **Instrumentos con fuente editable (`.tex` + `.pdf`):**
    * `Guion_de_entrevista_a_pacientes` (`.tex` y `.pdf`)
    * `Guion_de_entrevista_a_odontólogos` (`.tex` y `.pdf`)
    * `Consentimiento_Informado_DentiTech` (`.tex` y `.pdf`)
-5. **Corrección de paralelo:** Se unificó la identificación del curso a **Paralelo A**.
+5. **Paralelo:** Corregido a **Paralelo A**.
 
 ---
+
+## Pendientes en Seguimiento para TA-PFC-02
+
+* Verificación del PDF de la hoja del SGA (P1): **Paralelo A** y fecha límite visibles.
+* Gestión de la carta de aceptación firmada/sellada por la máxima autoridad de Clínica Odontológica Medicus y registro del primer contacto.
+* Actualización del manifiesto de evidencias (`EVI-01` a `EVI-03`) con estado real, fechas y huellas `SHA-256` de los respaldos privados (`@uteq.edu.ec`), respetando la LOPDP.
