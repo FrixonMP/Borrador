@@ -16,13 +16,6 @@ No se cuenta aún con entrevistas de Administrador, Recepcionista, Higienista, R
 | :--- | :--- | :--- | :--- | :--- |
 | DOC-E1 | Pendiente | Pendiente verificar | Primer contacto de Clínica Odontológica Medicus (pendiente por falta de entrega de Contreras) | Pendiente / no aplica |
 
-## Instrumentos aplicados
-
-| ID | Archivo | Detalle | SHA-256 |
-| :--- | :--- | :--- | :--- |
-| INS-01 | `TA-PFC-01/guion_odontologos.pdf` | Guion de 12 preguntas para odontólogos (`.tex` y `.pdf` en `TA-PFC-01/`) | Pendiente verificar |
-| INS-02 | `TA-PFC-01/guion_pacientes.pdf` | Guion de 12 preguntas para pacientes (`.tex` y `.pdf` en `TA-PFC-01/`) | Pendiente verificar |
-
 ## Entrevistas — Transcripciones
 
 | ID | Código de sesión | Entrevistador(a) | Archivo | Fecha | Estado | SHA-256 |
