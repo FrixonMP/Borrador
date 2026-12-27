@@ -20,14 +20,14 @@ No se cuenta aún con entrevistas de Administrador, Recepcionista, Higienista, R
 
 | ID | Código de sesión | Entrevistador(a) | Archivo | Fecha | Estado | SHA-256 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| EV-01 | `MED-ODO-01` | Landy | Pendiente | Pendiente verificar | Parcial (P1, P2, P4, P6) | Pendiente |
-| EV-02 | `MED-ODO-02` | Landy | Pendiente | Pendiente verificar | Parcial (9 ítems; término «bono» por confirmar) | Pendiente |
-| EV-03 | `MED-ODO-03` | Frixon | `MED-ODO-03/Transcripcion MED-ODO-03.pdf` | Pendiente verificar | Completa (12 preg.; sin audio/video) | `796724F15D3443CE757779BA11F9EC0ADF3DA32B9395EE796027E2FC2BF93336` |
-| EV-04 | `EXT-PAC-01` | Landy | Pendiente | Pendiente verificar | Parcial (P1, P7, P8 pendientes) | Pendiente |
-| EV-05 | `EXT-PAC-02` | Landy | Pendiente | Pendiente verificar | Parcial (P4, P7, P8 pendientes) | Pendiente |
-| EV-06 | `EXT-PAC-03` | Frixon | `EXT-PAC-03/Transcripcion-EXT-PAC-03.pdf` | Pendiente verificar | Completa (12 preg.) | `EFEC5265CE7B4BF6F55B7FCD4CFD9803493C07C0D063A3F1FEE0C197435DB130` |
-| EV-07 | `EXT-PAC-04` | Frixon | `EXT-PAC-04/Transcripcion EXT-PAC-04.pdf` | Pendiente verificar | Completa (12 preg.) | `3A188E13BC8F5B8E3FE86607BCFDC0537E343E0DC7BC03259DCBF8F965627AF6` |
-| EV-08 | `EXT-PAC-05` | Frixon | `EXT-PAC-05/Transcripcion-EXT-PAC-05.pdf` | Pendiente verificar | Completa (12 preg.) | `80E9A018E1B031A5663A4B3E2327813BBFA3674FB2DD368D8ACA6730C6018979` |
+| EV-01 | `MED-ODO-01` | Landy | Pendiente | 24/12/2026 | Parcial (P1, P2, P4, P6) | Pendiente |
+| EV-02 | `MED-ODO-02` | Landy | Pendiente | 17/12/2026 | Parcial (9 ítems; término «bono» por confirmar) | Pendiente |
+| EV-03 | `MED-ODO-03` | Frixon | `MED-ODO-03/Transcripcion MED-ODO-03.pdf` | 20/12/2026 | Completa (12 preg.; sin audio/video) | `796724F15D3443CE757779BA11F9EC0ADF3DA32B9395EE796027E2FC2BF93336` |
+| EV-04 | `EXT-PAC-01` | Landy | Pendiente | 17/12/2026 | Parcial (P1, P7, P8 pendientes) | Pendiente |
+| EV-05 | `EXT-PAC-02` | Landy | Pendiente | 17/12/2026 | Parcial (P4, P7, P8 pendientes) | Pendiente |
+| EV-06 | `EXT-PAC-03` | Frixon | `EXT-PAC-03/Transcripcion-EXT-PAC-03.pdf` | 20/12/2026 | Completa (12 preg.) | `EFEC5265CE7B4BF6F55B7FCD4CFD9803493C07C0D063A3F1FEE0C197435DB130` |
+| EV-07 | `EXT-PAC-04` | Frixon | `EXT-PAC-04/Transcripcion EXT-PAC-04.pdf` | 21/12/2026 | Completa (12 preg.) | `3A188E13BC8F5B8E3FE86607BCFDC0537E343E0DC7BC03259DCBF8F965627AF6` |
+| EV-08 | `EXT-PAC-05` | Frixon | `EXT-PAC-05/Transcripcion-EXT-PAC-05.pdf` | 23/12/2026 | Completa (12 preg.) | `80E9A018E1B031A5663A4B3E2327813BBFA3674FB2DD368D8ACA6730C6018979` |
 
 ## Entrevistas — Grabaciones de video (Google Meet) y audios
 
