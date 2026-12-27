@@ -24,34 +24,20 @@ Esta entrega (`TA-PFC-02`) documenta el análisis, priorización y modelado de r
 - Priorización MoSCoW (incluyendo exclusión `EXC-01`).
 - 6 casos de uso UML (`CU-01` a `CU-06`) y diagrama general.
 - Matriz de trazabilidad y manifiesto de evidencias con SHA-256.
-- Declaración de uso de inteligencia artificial.[cite: 7, 8]
+- Declaración de uso de inteligencia artificial.
 
-## Estructura esperada
+## Estructura de la carpeta
 
 ```text
 TA-PFC-02/
 ├── evidencias/
-│   ├── MANIFIESTO.md
-│   └── TRAZABILIDAD.md
+│   ├── MANIFIESTO.md        # Inventario sanitizado de evidencias y huellas SHA-256
+│   └── TRAZABILIDAD.md      # Trazabilidad entre evidencias, requisitos y casos de uso
 ├── figuras/
-│   └── casos_uso_general.png
-├── main.tex
-├── main.pdf
-├── referencias.bib
-└── README.md
-```[cite: 7, 8]
-
-## Requisitos para compilar
-
-- Distribución LaTeX con `pdflatex` y `bibtex` (TeX Live, MiKTeX o MacTeX), o compilación en **Overleaf**.
-- Paquetes utilizados en `main.tex`: `inputenc`, `fontenc`, `babel` (español), `geometry`, `graphicx`, `booktabs`, `tabularx`, `longtable`, `array`, `float`, `enumitem`, `microtype`, `adjustbox` y `hyperref`.[cite: 7]
-
-## Instrucciones de compilación
-
-Desde una terminal ubicada en la carpeta de `main.tex`:
-
-```bash
-pdflatex main.tex
-bibtex main
-pdflatex main.tex
-pdflatex main.tex
+│   ├── casos_uso_general.png     # Diagrama general de casos de uso UML exportado
+│   ├── casos_uso_general.drawio  # Fuente editable del diagrama en Draw.io
+│   └── README.md                 # Documentación de las figuras de la entrega
+├── main.tex                 # Fuente LaTeX del informe técnico
+├── main.pdf                 # Informe compilado
+├── referencias.bib          # Bibliografía en formato IEEE
+└── README.md                # Guía general y de compilación de TA-PFC-02
