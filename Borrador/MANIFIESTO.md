@@ -14,7 +14,7 @@ No se cuenta aún con entrevistas de Administrador, Recepcionista, Higienista, R
 
 | ID | Archivo | Fecha | Detalle | SHA-256 |
 | :--- | :--- | :--- | :--- | :--- |
-| DOC-E1 | Pendiente | Pendiente verificar | Carta de aceptación / primer contacto de Clínica Odontológica Medicus | Pendiente / no aplica |
+| DOC-E1 | Pendiente | Pendiente verificar | Primer contacto de Clínica Odontológica Medicus (pendiente por falta de entrega de Contreras) | Pendiente / no aplica |
 
 ## Instrumentos aplicados
 
