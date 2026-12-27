@@ -29,7 +29,9 @@ TA-PFC-02/
 ├── main.pdf                 # Informe compilado
 ├── referencias.bib          # Bibliografía en formato IEEE
 └── README.md                # Guía general y de compilación de TA-PFC-02
+```
 
+---
 ## Requisitos para compilar
 Distribución LaTeX con pdflatex y bibtex (TeX Live, MiKTeX o MacTeX), o compilación en Overleaf. Paquetes utilizados en main.tex: inputenc, fontenc, babel (español), geometry, graphicx, booktabs, tabularx, longtable, array, float, enumitem, microtype, adjustbox y hyperref.
 
