@@ -46,14 +46,14 @@ No se cuenta aún con entrevistas de Administrador, Recepcionista, Higienista, R
 
 | ID | Código de sesión | Archivo | Fecha | SHA-256 |
 | :--- | :--- | :--- | :--- | :--- |
-| EV-17 | `MED-ODO-01` | Pendiente | Pendiente verificar | Pendiente |
-| EV-18 | `MED-ODO-02` | Pendiente | Pendiente verificar | Pendiente |
-| EV-19 | `MED-ODO-03` | `MED-ODO-03/Consentimiento-MED-ODO-03.pdf` | Pendiente verificar | `58F5203F21A16377F71E4596A330018A62E2639DB3FA904A7ED147F3580A4099` |
-| EV-20 | `EXT-PAC-01` | Pendiente | Pendiente verificar | Pendiente |
-| EV-21 | `EXT-PAC-02` | Pendiente | Pendiente verificar | Pendiente |
-| EV-22 | `EXT-PAC-03` | `EXT-PAC-03/Consentimiento-EXT-PAC-03.pdf` | Pendiente verificar | `C1C01BEF3DAFD63EEDBB54046A72FAD400FA6AD6F12C6706773589023A808E37` |
-| EV-23 | `EXT-PAC-04` | `EXT-PAC-04/Consentimiento-EXT-PAC-04.pdf` | Pendiente verificar | `FCD08F96C0DCEE2AAB1B0F87C36D1A6E5BC3080A881C5F7BA8333C029FC184D8` |
-| EV-24 | `EXT-PAC-05` | `EXT-PAC-05/Consentimiento-EXT-PAC-05.pdf` | Pendiente verificar | `1F8424724689F7A4617BA4DE45056B9E2855D81B80906FD493E751B923C0610D` |
+| EV-17 | `MED-ODO-01` | Pendiente | 24/12/2026 | Pendiente |
+| EV-18 | `MED-ODO-02` | Pendiente | 17/12/2026 | Pendiente |
+| EV-19 | `MED-ODO-03` | `MED-ODO-03/Consentimiento-MED-ODO-03.pdf` | 20/12/2026 | `58F5203F21A16377F71E4596A330018A62E2639DB3FA904A7ED147F3580A4099` |
+| EV-20 | `EXT-PAC-01` | Pendiente | 17/12/2026 | Pendiente |
+| EV-21 | `EXT-PAC-02` | Pendiente | 17/12/2026 | Pendiente |
+| EV-22 | `EXT-PAC-03` | `EXT-PAC-03/Consentimiento-EXT-PAC-03.pdf` | 20/12/2026 | `C1C01BEF3DAFD63EEDBB54046A72FAD400FA6AD6F12C6706773589023A808E37` |
+| EV-23 | `EXT-PAC-04` | `EXT-PAC-04/Consentimiento-EXT-PAC-04.pdf` | 21/12/2026 | `FCD08F96C0DCEE2AAB1B0F87C36D1A6E5BC3080A881C5F7BA8333C029FC184D8` |
+| EV-24 | `EXT-PAC-05` | `EXT-PAC-05/Consentimiento-EXT-PAC-05.pdf` | 23/12/2026 | `1F8424724689F7A4617BA4DE45056B9E2855D81B80906FD493E751B923C0610D` |
 
 ## Cómo se verifica la custodia
 
