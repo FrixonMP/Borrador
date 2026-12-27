@@ -16,6 +16,7 @@
 Esta entrega (TA-PFC-02) documenta el análisis, priorización y modelado de requisitos para DentiTech bajo ISO/IEC/IEEE 29148:2018, MoSCoW y UML: cierre de correcciones de la Entrega 1 (C-01 a C-08), registro de 8 entrevistas codificadas (MED-ODO-01 a MED-ODO-03 y EXT-PAC-01 a EXT-PAC-05), 18 requisitos funcionales candidatos (RF-01 a RF-18) y 3 requisitos no funcionales clave (RNF-01 a RNF-03), análisis de conflictos, dependencias y completitud, priorización MoSCoW (incluyendo exclusión EXC-01), 6 casos de uso UML (CU-01 a CU-06) y diagrama general, matriz de trazabilidad y manifiesto de evidencias con SHA-256, y declaración de uso de inteligencia artificial.
 
 ## Estructura de la carpeta
+```text
 TA-PFC-02/
 ├── evidencias/
 │   ├── MANIFIESTO.md        # Inventario sanitizado de evidencias y huellas SHA-256
