@@ -41,6 +41,10 @@ pdflatex main.tex
 Si compilas en Overleaf, sube main.tex, referencias.bib y las carpetas figuras/ y evidencias/ (según corresponda), y compila con pdfLaTeX.
 
 ## Declaración de uso de inteligencia artificial
-Landy Lorena Fuertes Calvo: Utilicé ChatGPT (OpenAI) como una herramienta de apoyo para la revisión del documento que le proporcioné. Me ayudó a identificar inconsistencias, organizar la información, elaborar el diagrama general de casos de uso y relacionar los requisitos con la matriz de trazabilidad. Con base en estas orientaciones, realicé las incorporaciones y correcciones correspondientes en el repositorio GitHub. Queda pendiente la comprobación final de las evidencias y la compilación del documento.
+* **Landy Lorena Fuertes Calvo**
+LUtilicé ChatGPT (OpenAI) como una herramienta de apoyo para la revisión del documento que le proporcioné. Me ayudó a identificar inconsistencias, organizar la información, elaborar el diagrama general de casos de uso y relacionar los requisitos con la matriz de trazabilidad. Con base en estas orientaciones, realicé las incorporaciones y correcciones correspondientes en el repositorio GitHub. Queda pendiente la comprobación final de las evidencias y la compilación del documento.
 
-Morán Pilaguano Frixon Fernando: Herramienta y versión: Google Gemini (modelo Gemini 3 Flash, versión de diciembre de 2026). Finalidad de uso: Apoyo limitado exclusivamente a la revisión ortográfica y gramatical, así como al diagnóstico de errores de compilación en LaTeX. Forma de verificación: Cotejo directo línea por línea de main.tex y main.pdf, compilación local con pdflatex / bibtex y verificación manual de todos los datos y cálculos.
+* **Morán Pilaguano Frixon Fernando**
+* **Herramienta y versión:** Google Gemini (modelo Gemini 3 Flash, versión de diciembre de 2026).
+* **Finalidad de uso:** Apoyo limitado exclusivamente a la revisión ortográfica y gramatical, así como al diagnóstico de errores de compilación en LaTeX.
+* **Forma de verificación:** Cotejo directo línea por línea de `main.tex` y `main.pdf`, compilación local con `pdflatex` / `bibtex` y verificación manual de todos los datos y cálculos.
