@@ -35,8 +35,11 @@ TA-PFC-02/
 ## Requisitos para compilar
 Distribución LaTeX con pdflatex y bibtex (TeX Live, MiKTeX o MacTeX), o compilación en Overleaf. Paquetes utilizados en main.tex: inputenc, fontenc, babel (español), geometry, graphicx, booktabs, tabularx, longtable, array, float, enumitem, microtype, adjustbox y hyperref.
 
-## Instrucciones de compilación
-Desde una terminal ubicada en la carpeta de main.tex:
+### Instrucciones de compilación
+
+Desde una terminal ubicada en la carpeta de `main.tex`:
+
+```bash
 pdflatex main.tex
 bibtex main
 pdflatex main.tex
@@ -45,7 +48,7 @@ Si compilas en Overleaf, sube main.tex, referencias.bib y las carpetas figuras/ 
 
 ## Declaración de uso de inteligencia artificial
 * **Landy Lorena Fuertes Calvo**
-LUtilicé ChatGPT (OpenAI) como una herramienta de apoyo para la revisión del documento que le proporcioné. Me ayudó a identificar inconsistencias, organizar la información, elaborar el diagrama general de casos de uso y relacionar los requisitos con la matriz de trazabilidad. Con base en estas orientaciones, realicé las incorporaciones y correcciones correspondientes en el repositorio GitHub. Queda pendiente la comprobación final de las evidencias y la compilación del documento.
+Utilicé ChatGPT (OpenAI) como una herramienta de apoyo para la revisión del documento que le proporcioné. Me ayudó a identificar inconsistencias, organizar la información, elaborar el diagrama general de casos de uso y relacionar los requisitos con la matriz de trazabilidad. Con base en estas orientaciones, realicé las incorporaciones y correcciones correspondientes en el repositorio GitHub. Queda pendiente la comprobación final de las evidencias y la compilación del documento.
 
 * **Morán Pilaguano Frixon Fernando**
 * **Herramienta y versión:** Google Gemini (modelo Gemini 3 Flash, versión de diciembre de 2026).
