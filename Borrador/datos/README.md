@@ -1,34 +1,41 @@
-# Registro Personal de Correcciones — TA-PFC-E1
+# DentiTech — TA-PFC-02 (Entrega 2)
 
-**Estudiante:** Morán Pilaguano Frixon Fernando  
-**Asignatura:** Ingeniería de Requerimientos (ISR-401) — Paralelo A  
-**Equipo:** DentiTech (Clínica Odontológica Medicus)  
+**Proyecto:** Sistema de Gestión para Clínica Odontológica Medicus (Cooperativa Jet, Quevedo, Los Ríos)  
+**Asignatura:** Ingeniería de Requerimientos (ISR-401) — 4.° Nivel, Paralelo A  
 **Docente:** Gleiston Cicerón Guerrero Ulloa, PhD  
-**Propósito:** Resumen auxiliar de las correcciones aplicadas tras la retroalimentación de la Entrega 1 (`TA-PFC-E1`) para facilitar su revisión en `TA-PFC-02`.
+**Institución:** Universidad Técnica Estatal de Quevedo (UTEQ) — Facultad de Ciencias de la Computación  
+**Cierre de entrega:** 26 de diciembre de 2026, 23:59  
+**Repositorio:** https://github.com/kcontrerasc3-cloud/DentiTech
 
----
+## Equipo de trabajo
 
-## Correcciones Aplicadas
+- Contreras Chávez Kevin Germán
+- Fuertes Calvo Landy Lorena
+- Morán Pilaguano Frixon Fernando
 
-1. **Reestructuración de la Sección 2 (Partes Interesadas y Contexto del Sistema):**
-   * `2.1.` Identificación y Caracterización de Partes Interesadas
-   * `2.2.` Matriz Poder-Interés
-   * `2.3.` Contexto y Límites del Sistema
-   * `2.4.` Análisis de las Ocho Perspectivas del Contexto (alineadas a las 8 perspectivas del sílabo)
-   * `2.4.1.` Partes interesadas complementarias
-   * `2.4.2.` Correspondencia con el plan de elicitación
-2. **Compilación LaTeX:** Se corrigieron los errores que impedían compilar el documento; actualmente compila limpio.
-3. **Estandarización del PDF:** El archivo compilado se renombró de `DentiTech.pdf` a `main.pdf`.
-4. **Instrumentos con fuente editable (`.tex` + `.pdf`):**
-   * `Guion_de_entrevista_a_pacientes` (`.tex` y `.pdf`)
-   * `Guion_de_entrevista_a_odontólogos` (`.tex` y `.pdf`)
-   * `Consentimiento_Informado_DentiTech` (`.tex` y `.pdf`)
-5. **Paralelo:** Corregido a **Paralelo A**.
+## Descripción de la entrega
 
----
+Esta entrega (`TA-PFC-02`) convierte el plan de elicitación de `TA-PFC-E1` en requisitos analizados, priorizados y modelados con casos de uso UML para **DentiTech**, aplicando ISO/IEC/IEEE 29148:2018, priorización MoSCoW y modelado UML. Incluye:
 
-## Pendientes en Seguimiento para TA-PFC-02
+- Cierre de correcciones de la Entrega 1 (`C-01` a `C-08`).
+- Registro de 8 entrevistas codificadas (`MED-ODO-01` a `MED-ODO-03` y `EXT-PAC-01` a `EXT-PAC-05`).
+- 18 requisitos funcionales candidatos verificables (`RF-01` a `RF-18`) y 3 requisitos no funcionales clave (`RNF-01` a `RNF-03`).
+- Análisis de conflictos, dependencias y completitud.
+- Priorización MoSCoW (incluyendo exclusión `EXC-01`).
+- 6 casos de uso UML detallados (`CU-01` a `CU-06`) y diagrama general.
+- Matriz de trazabilidad evidencia ↔ requisito ↔ caso de uso.
+- Declaración de uso de inteligencia artificial.
 
-* Verificación del PDF de la hoja del SGA (P1): **Paralelo A** y fecha límite visibles.
-* Gestión de la carta de aceptación firmada/sellada por la máxima autoridad de Clínica Odontológica Medicus y registro del primer contacto.
-* Actualización del manifiesto de evidencias (`EVI-01` a `EVI-03`) con estado real, fechas y huellas `SHA-256` de los respaldos privados (`@uteq.edu.ec`), respetando la LOPDP.
+## Estructura de la carpeta
+
+```text
+TA-PFC-02/
+├── evidencias/
+│   ├── MANIFIESTO.md       # Inventario sanitizado de evidencias y huellas SHA-256
+│   └── TRAZABILIDAD.md     # Enlace entre evidencias, requisitos y casos de uso
+├── figuras/
+│   └── casos_uso_general.png
+├── main.tex                # Fuente LaTeX del informe
+├── main.pdf                # Informe compilado
+├── referencias.bib         # Referencias bibliográficas (formato IEEE)
+└── README.md               # Este archivo
