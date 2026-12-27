@@ -8,7 +8,7 @@ Este archivo cierra el enlace de trazabilidad del proyecto DentiTech: cada evide
 | :--- | :--- | :--- | :--- | :--- |
 | `MED-ODO-01` | Odontólogo | Landy | `RF-01`, `RF-02`, `RF-04`, `RF-07` | Entrevista parcial (P1, P2, P4, P6). |
 | `MED-ODO-02` | Odontóloga | Landy | `RF-01`, `RF-02`, `RF-03`, `RF-04`, `RF-11`, `RF-18` | Entrevista parcial (9 ítems; término «bono» por confirmar en audio). |
-| `MED-ODO-03` | Odontólogo | Frixon | `RF-01` a `RF-17`, `RNF-01` | Entrevista completa (12 preguntas); sin audio ni video en custodia. |
+| `MED-ODO-03` | Odontólogo | Frixon | `RF-01` a `RF-17`, `RNF-01` | Entrevista parcial (12 preguntas); sin audio ni video en custodia. |
 | `EXT-PAC-01` | Paciente | Landy | `RF-02`, `RF-04`, `RF-05`, `RF-08`, `RF-11`, `RF-15`, `RF-18` | Entrevista parcial (P1, P7, P8 pendientes). |
 | `EXT-PAC-02` | Paciente | Landy | `RF-02`, `RF-04`, `RF-08`, `RF-10`, `RF-11`, `RF-15`, `EXC-01` | Entrevista parcial (P4, P7, P8 pendientes). |
 | `EXT-PAC-03` | Paciente | Frixon | `RF-02`, `RF-03`, `RF-04`, `RF-05`, `RF-06`, `RF-08`, `RF-10`, `RF-11`, `RF-12`, `RF-15`, `RNF-01`, `RNF-02` | Entrevista completa (12 preguntas; audio, Google Meet, transcripción y consentimiento). |
