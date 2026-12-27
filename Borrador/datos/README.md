@@ -28,7 +28,6 @@ Esta entrega (`TA-PFC-02`) documenta el análisis, priorización y modelado de r
 
 ## Estructura de la carpeta
 
-```text
 TA-PFC-02/
 ├── evidencias/
 │   ├── MANIFIESTO.md        # Inventario sanitizado de evidencias y huellas SHA-256
@@ -41,28 +40,34 @@ TA-PFC-02/
 ├── main.pdf                 # Informe compilado
 ├── referencias.bib          # Bibliografía en formato IEEE
 └── README.md                # Guía general y de compilación de TA-PFC-02
-Requisitos para compilar
-Distribución LaTeX con pdflatex y bibtex (TeX Live, MiKTeX o MacTeX), o compilación en Overleaf.
 
-Paquetes utilizados en main.tex: inputenc, fontenc, babel (español), geometry, graphicx, booktabs, tabularx, longtable, array, float, enumitem, microtype, adjustbox y hyperref.
+## Requisitos para compilar
 
-Instrucciones de compilación
-Desde una terminal ubicada en la carpeta de main.tex:
+Distribución LaTeX con `pdflatex` y `bibtex` (TeX Live, MiKTeX o MacTeX), o compilación en Overleaf.
 
-Bash
+Paquetes utilizados en `main.tex`: `inputenc`, `fontenc`, `babel` (español), `geometry`, `graphicx`, `booktabs`, `tabularx`, `longtable`, `array`, `float`, `enumitem`, `microtype`, `adjustbox` y `hyperref`.
+
+## Instrucciones de compilación
+
+Desde una terminal ubicada en la carpeta de `main.tex`:
+
 pdflatex main.tex
 bibtex main
 pdflatex main.tex
 pdflatex main.tex
-Si compilas en Overleaf, sube main.tex, referencias.bib y las carpetas figuras/ y evidencias/ (según corresponda), y compila con pdfLaTeX.
 
-Declaración de uso de inteligencia artificial
-Landy Lorena Fuertes Calvo
+Si compilas en Overleaf, sube `main.tex`, `referencias.bib` y las carpetas `figuras/` y `evidencias/` (según corresponda), y compila con pdfLaTeX.
+
+## Declaración de uso de inteligencia artificial
+
+### Landy Lorena Fuertes Calvo
+
 Utilicé ChatGPT (OpenAI) como una herramienta de apoyo para la revisión del documento que le proporcioné. Me ayudó a identificar inconsistencias, organizar la información, elaborar el diagrama general de casos de uso y relacionar los requisitos con la matriz de trazabilidad. Con base en estas orientaciones, realicé las incorporaciones y correcciones correspondientes en el repositorio GitHub. Queda pendiente la comprobación final de las evidencias y la compilación del documento.
 
-Morán Pilaguano Frixon Fernando
+### Morán Pilaguano Frixon Fernando
+
 Herramienta y versión: Google Gemini (modelo Gemini 3 Flash, versión de diciembre de 2026).
 
 Finalidad de uso: Apoyo limitado exclusivamente a la revisión ortográfica y gramatical, así como al diagnóstico de errores de compilación en LaTeX.
 
-Forma de verificación: Cotejo directo línea por línea de main.tex y main.pdf, compilación local con pdflatex / bibtex y verificación manual de todos los datos y cálculos.
+Forma de verificación: Cotejo directo línea por línea de `main.tex` y `main.pdf`, compilación local con `pdflatex` / `bibtex` y verificación manual de todos los datos y cálculos.
