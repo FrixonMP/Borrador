@@ -45,7 +45,9 @@ bibtex main
 pdflatex main.tex
 pdflatex main.tex
 Si compilas en Overleaf, sube main.tex, referencias.bib y las carpetas figuras/ y evidencias/ (según corresponda), y compila con pdfLaTeX.
+```
 
+---
 ## Declaración de uso de inteligencia artificial
 * **Landy Lorena Fuertes Calvo**
 Utilicé ChatGPT (OpenAI) como una herramienta de apoyo para la revisión del documento que le proporcioné. Me ayudó a identificar inconsistencias, organizar la información, elaborar el diagrama general de casos de uso y relacionar los requisitos con la matriz de trazabilidad. Con base en estas orientaciones, realicé las incorporaciones y correcciones correspondientes en el repositorio GitHub. Queda pendiente la comprobación final de las evidencias y la compilación del documento.
